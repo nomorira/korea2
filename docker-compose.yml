@@ -1,0 +1,17 @@
+version: "3.9"
+
+services:
+  collector:
+    build: .
+    image: korea2-collector:local
+    container_name: korea2-collector
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/data
+      - ./logs:/app/logs
+    environment:
+      - DB_PATH=/data/snapshots.db
+      - LOG_DIR=/app/logs
+      - TZ=Asia/Seoul

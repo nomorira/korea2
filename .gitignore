@@ -1,0 +1,40 @@
+# 보안 — 절대 커밋 금지
+.env
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# 가상 환경
+.venv/
+venv/
+env/
+
+# 데이터 / 로그 (용량 큼)
+*.db
+*.sqlite
+*.sqlite3
+data/
+logs/
+*.log
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/

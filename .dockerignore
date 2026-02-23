@@ -1,0 +1,70 @@
+# =============================================================================
+# .dockerignore — Docker 빌드에서 제외할 파일/디렉토리
+# =============================================================================
+
+# ----- 보안 민감 파일 -----
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# ----- 데이터베이스 / 데이터 파일 (용량 큼) -----
+*.db
+*.sqlite
+*.sqlite3
+data/
+/data
+
+# ----- 로그 파일 -----
+logs/
+*.log
+
+# ----- Python 캐시 / 빌드 아티팩트 -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ----- 가상 환경 -----
+.venv/
+venv/
+env/
+ENV/
+
+# ----- 개발 도구 및 IDE -----
+.git/
+.gitignore
+.github/
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ----- 테스트 파일 (프로덕션 이미지 불필요) -----
+test_*.py
+*_test.py
+tests/
+
+# ----- 문서 -----
+README.md
+*.md
+
+# ----- Docker 관련 (자기 참조 방지) -----
+Dockerfile*
+docker-compose*.yml
+.dockerignore
